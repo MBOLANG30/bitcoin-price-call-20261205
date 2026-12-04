@@ -1,0 +1,1 @@
+{"description":"One short BTC/USD price forecast for 21:00 WIB 5 December 2026, written for make.fun's Bitcoin Price Call bounty.","license":"MIT","name":"bitcoin-price-call-20261205","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
